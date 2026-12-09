@@ -1,0 +1,8 @@
+id: classisland.chemequation
+name: 化学方程式
+description: 桌面化学方程式练习工具：配平校验、小键盘、常用化合价与元素周期表
+entranceAssembly: "ChemEquation.dll"
+url: https://docs.classisland.tech
+apiVersion: 2.0.0.0
+version: 1.0.0.0
+author: ClassIsland

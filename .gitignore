@@ -1,0 +1,19 @@
+# 构建产物
+bin/
+obj/
+cipx/
+
+# 用户与 IDE 文件
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# 本地工具链（本项目用工作区便携环境构建）
+.tools/
+.cache/
+
+# 系统文件
+Thumbs.db
+desktop.ini
